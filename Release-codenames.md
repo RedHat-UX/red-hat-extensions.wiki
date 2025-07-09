@@ -1,6 +1,6 @@
 ## Release code names
 
-[Red Hat Design System](https://github.com/RedHat-UX/red-hat-design-system) uses Pokémon characters for release codenames. 
+[Red Hat Design System](https://github.com/RedHat-UX/red-hat-design-system) uses [Pokémon characters for release codenames](https://github.com/RedHat-UX/red-hat-design-system/wiki/Release-Cadence-&-Naming). 
 
 Here we will use mythological names. 
 

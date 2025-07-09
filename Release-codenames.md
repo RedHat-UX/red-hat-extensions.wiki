@@ -4,7 +4,7 @@
 
 Here we will use mythological names. 
 
-These codenames will be used in staging branches `staging/acheron` instead of version numbers (e.g., ' staging/v0.1.0'), as the version numbers may change due to the need to release a major breaking change which would change the version name to 1.0.0 in the middle of a release cycle.
+These codenames will be used in staging branches `staging/acheron` instead of version numbers (e.g., ' staging/v0.1.0'), as the version numbers may change due to the need to release a major breaking change, which would change the version name to 1.0.0 in the middle of a release cycle.
 
 Here is a list of 100 names of mythological figures or events that we will use to create and track releases.
 

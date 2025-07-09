@@ -2,7 +2,7 @@
 
 [Red Hat Design System](https://github.com/RedHat-UX/red-hat-design-system) uses Pokémon characters for release codenames. 
 
-Here we use mythological names. 
+Here we will use mythological names. 
 
 These codenames will be used in staging branches `staging/acheron` instead of version numbers (e.g., ' staging/v0.1.0'), as the version numbers may change due to the need to release a major breaking change which would change the version name to 1.0.0 in the middle of a release cycle.
 
